@@ -24,8 +24,13 @@ public class Main {
         System.out.println("Pesquisando 25:");
         System.out.println(tree.contains(25) ? "Encontrado!\n" : "Não encontrado!\n");
 
-        System.out.println("Removendo 20...\n");
-        tree.remove(20);
+        System.out.println("Removendo 40...\n");
+        tree.remove(40);
+        System.out.println("Removendo 50...\n");
+        tree.remove(50);
+
+        System.out.println("Estrutura da árvore após remoção: ");
+        tree.showTree();
 
         System.out.println("Árvore em ordem:");
         for (int val : tree.inOrder()) {
@@ -35,5 +40,8 @@ public class Main {
 
         System.out.println("Pesquisando 20:");
         System.out.println(tree.contains(20) ? "Encontrado!" : "Não encontrado!");
+
+        System.out.println("Pesquisando 40:");
+        System.out.println(tree.contains(40) ? "Encontrado!" : "Não encontrado!");
     }
 }
